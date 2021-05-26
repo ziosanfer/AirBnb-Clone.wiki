@@ -27,6 +27,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | number    | not null, primary key |
+| title       | string    | not null              |
 | body        | string    | not null              |
 
 ## Reservations
