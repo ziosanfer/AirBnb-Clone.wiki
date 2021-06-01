@@ -21,21 +21,21 @@
     likes: {
       1: {
         id: 1,
-        place_id: "Best treehouse west of Burbank",
-        user_id: 4
+        placeId: "Best treehouse west of Burbank",
+        userId: 4
 
       },
       2: {
         id: 2,
         body: "Mediocre space for a mediocre price",
-        user_id: 4
+        userId: 4
       },
     },
     reservations: {
       1: {
         id: 1,
-        place_id: "Best treehouse west of Burbank",
-        user_id: 4
+        placeId: "Best treehouse west of Burbank",
+        userId: 4
 
       },
     },
