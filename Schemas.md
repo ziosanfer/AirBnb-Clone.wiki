@@ -1,4 +1,4 @@
-## users
+## `users`
 | **column name**    | **data type** | **details**                 |
 |-----------------|-----------|---------------------------|
 | id              | number    | not null, primary key     |
@@ -11,7 +11,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## likes
+## `likes`
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | id          | number    | not null, primary key          |
@@ -23,14 +23,14 @@
 * place_id references places
 * user_id references users
 
-## places
+## `places`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | number    | not null, primary key |
 | title       | string    | not null              |
 | body        | string    | not null              |
 
-## reservations
+## `reservations`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | number    | not null, primary key          |
