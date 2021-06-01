@@ -4,17 +4,17 @@
      places: {
        1: {
         id: 1,
-        title: "Fergalicious Treehouse"
+        title: "Fergalicious Treehouse",
         body: "Most fergalicious treehouse west of Burbank",
       },
       2: {
         id: 2,
-        title: "Mi di Ocré"
+        title: "Mi di Ocré",
         body: "Mediocre space for a mediocre price",
       },
       3: {
         id: 3,
-        title: "Buckingham Palace"
+        title: "Buckingham Palace",
         body: "Only humans allowed. Please don't reserve if not human, I don't need a repeat of what happened last time.",
       }
     },
