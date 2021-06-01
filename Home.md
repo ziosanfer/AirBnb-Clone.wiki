@@ -1,5 +1,5 @@
 # Welcome to the AirBnb-Clone wiki!
-## HI, I'm Z and this is my attempt at making an AirBnB clone
+## Hi, I'm Z and this is my attempt at making an AirBnB clone
 > * [MVP List](https://github.com/ziosanfer/AirBnb-Clone/wiki/MVP-List)
 > * [Schemas](https://github.com/ziosanfer/AirBnb-Clone/wiki/Schemas)
 > * [Sample State](https://github.com/ziosanfer/AirBnb-Clone/wiki/Sample-State)
