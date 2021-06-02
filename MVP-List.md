@@ -1,7 +1,7 @@
 # MVP List
 ### This app is to help people find a tree to rent.
 
-1. New Account Creation
+### 1. New Account Creation
 * Estimated time: 1 day
 2. Production READMe
 * > Estimated time: 1 day
