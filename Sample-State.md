@@ -15,7 +15,8 @@
       3: {
         id: 3,
         title: "Buckingham Palace",
-        body: "Only humans allowed. Please don't reserve if not human, I don't need a repeat of what happened last time.",
+        body: "Only humans allowed. Please don't reserve if not human, I don't need a repeat of what happened 
+        last time.",
       }
     },
     likes: {
