@@ -1,5 +1,5 @@
 ## `users`
-| **column name**    | **data type** | **details**                 |
+| **`column name`**    | **`data type`** | **`details`**                 |
 |-----------------|-----------|---------------------------|
 | id              | number    | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -12,7 +12,7 @@
 * index on session_token, unique: true
 
 ## `likes`
-| **column name** | **data type** | **details**                        |
+| **`column name`** | **`data type`** | **`details`**                        |
 |-------------|-----------|--------------------------------|
 | id          | number    | not null, primary key          |
 | place_id    | number    | not null, indexed, foreign key |
@@ -24,14 +24,14 @@
 * `user_id` references `users`
 
 ## `places`
-| column name | data type | details               |
+| `column name` | `data type` | `details`               |
 |-------------|-----------|-----------------------|
 | id          | number    | not null, primary key |
 | title       | string    | not null              |
 | body        | string    | not null              |
 
 ## `reservations`
-| column name | data type | details                        |
+| `column name` | `data type` | `details`                        |
 |-------------|-----------|--------------------------------|
 | id          | number    | not null, primary key          |
 | place_id    | number    | not null, indexed, foreign key |
