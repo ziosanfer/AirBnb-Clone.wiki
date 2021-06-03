@@ -20,8 +20,8 @@
 
 * index on place_id
 * index on user_id
-* place_id references places
-* user_id references users
+* `place_id` references `places`
+* `user_id` references `users`
 
 ## `places`
 | column name | data type | details               |
@@ -39,5 +39,5 @@
 
 * index on place_id
 * index on user_id
-* place_id references places
-* user_id references users
+* `place_id` references `places`
+* `user_id` references `users`
